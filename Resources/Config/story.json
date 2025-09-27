@@ -1,0 +1,49 @@
+{
+  "start": {
+    "id": "start",
+    "type": "plot",
+    "children": [
+      {
+        "id": "123",
+        "text": "1234"
+      },
+      {
+        "id": "12314",
+        "text": "ewqe"
+      }
+    ],
+    "backgroundMusic": "2",
+    "backgroundImage": null,
+    "plot": "Hello, world!"
+  },
+  "123": {
+    "id": "123",
+    "type": "npc_talk",
+    "children": [
+      {
+        "id": "ewqe",
+        "text": "eaas da"
+      }
+    ],
+    "backgroundMusic": "123",
+    "backgroundImage": "123",
+    "npcId": "123wq",
+    "dialogue": "qweq"
+  },
+  "ewqe": {
+    "id": "ewqe",
+    "type": "plot",
+    "children": [],
+    "backgroundMusic": null,
+    "backgroundImage": null,
+    "plot": ""
+  },
+  "12314": {
+    "id": "12314",
+    "type": "plot",
+    "children": [],
+    "backgroundMusic": null,
+    "backgroundImage": null,
+    "plot": ""
+  }
+}
